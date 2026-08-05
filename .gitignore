@@ -1,0 +1,6 @@
+.vercel
+.ods
+.od-skills
+.file-versions
+*.artifact.json
+*.png
