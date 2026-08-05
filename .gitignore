@@ -1,6 +1,15 @@
-.vercel
-.ods
-.od-skills
-.file-versions
+node_modules/
+dist/
+*.local
+
+*.tsbuildinfo
+
+.vercel/
+.DS_Store
+
+# Open Design workspace artifacts
+.file-versions/
+.od-skills/
 *.artifact.json
-*.png
+image.png
+image-1.png

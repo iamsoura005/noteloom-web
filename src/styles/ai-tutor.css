@@ -1,0 +1,33 @@
+/* ─── AI Tutor chat (verbatim from ai-tutor.html) ─────────────────────── */
+
+.content.ai-tutor { padding: clamp(20px, 3vw, 36px) clamp(18px, 3vw, 32px) 60px; max-width: 920px; margin: 0 auto; }
+.ai-tutor .greet { text-align: center; padding-top: 14px; }
+.ai-tutor .greet h1 { font-family: var(--font-display); font-weight: 500; font-size: clamp(26px, 3vw, 36px); letter-spacing: -.02em; }
+.ai-tutor .greet p { color: var(--muted); margin-top: 8px; max-width: 46ch; margin-left: auto; margin-right: auto; }
+
+.chat { margin-top: 28px; display: flex; flex-direction: column; gap: 18px; }
+.msg { display: flex; gap: 14px; max-width: 90%; }
+.msg .bub { border: 1px solid var(--hair); border-radius: 4px 18px 18px 18px; background: color-mix(in oklch, var(--surface) 46%, transparent); padding: 14px 16px; font-size: 14px; line-height: 1.6; }
+.msg .bub .meta { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
+.msg .bub .src { font-family: var(--font-mono); font-size: 10.5px; color: var(--muted); letter-spacing: .04em; }
+.msg .bub .src b { color: var(--accent); font-weight: 500; }
+.msg.user { align-self: flex-end; flex-direction: row-reverse; }
+.msg.user .bub { border-radius: 18px 4px 18px 18px; background: var(--glow); border-color: color-mix(in oklch, var(--accent) 35%, var(--hair)); }
+.msg .ic { width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; flex: 0 0 auto; }
+.msg .ic.ai { background: var(--glow); color: var(--accent); }
+.msg .ic.me { background: color-mix(in oklch, var(--fg) 10%, transparent); color: var(--muted); }
+.msg .ic svg { width: 17px; height: 17px; stroke: currentColor; fill: none; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+
+.pills { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 22px; justify-content: center; }
+.pill { border: 1px solid var(--hair); background: color-mix(in oklch, var(--fg) 5%, transparent); color: var(--muted); font-size: 12.5px; padding: 8px 14px; border-radius: 999px; transition: all .18s; }
+.pill:hover { border-color: var(--accent); color: var(--fg); }
+
+.composer { position: sticky; bottom: 0; margin-top: 26px; background: color-mix(in oklch, var(--bg) 86%, transparent); backdrop-filter: blur(14px); padding: 14px 0 20px; border-top: 1px solid var(--hair); }
+.composer .row { display: flex; gap: 10px; align-items: center; }
+.composer textarea { flex: 1; min-height: 52px; max-height: 140px; resize: vertical; border-radius: 16px; border: 1px solid var(--hair); background: color-mix(in oklch, var(--bg-deep) 60%, transparent); color: var(--fg); font-family: var(--font-body); font-size: 14px; line-height: 1.5; padding: 14px 18px; outline: none; transition: border-color .2s, box-shadow .2s; }
+.composer textarea::placeholder { color: var(--muted); }
+.composer textarea:focus { border-color: var(--accent); box-shadow: 0 0 0 3px var(--glow); }
+.composer .send { width: 52px; height: 52px; border-radius: 50%; background: var(--accent); border: none; color: var(--bg-deep); display: grid; place-items: center; flex: 0 0 auto; transition: transform .2s, background .2s; }
+.composer .send:hover { transform: translateY(-1px); background: color-mix(in oklch, var(--accent) 88%, var(--bg-deep)); }
+.composer .send svg { width: 20px; height: 20px; stroke: currentColor; fill: none; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+.composer .hint { font-family: var(--font-mono); font-size: 10.5px; color: var(--muted); margin-top: 10px; letter-spacing: .04em; text-align: center; }
